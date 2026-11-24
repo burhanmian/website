@@ -1,9 +1,10 @@
-import {isProjectOpen} from './project-view.js?v=64';
-import {createHardwareProjects} from './hardware-projects.js?v=64';
-import { createMonitorPortfolio } from './monitor-portfolio.js?v=64';
+import {stationWaypoints,readyToTransfer} from './station-route.mjs?v=68';
+import {isProjectOpen} from './project-view.js?v=68';
+import {createHardwareProjects} from './hardware-projects.js?v=68';
+import { createMonitorPortfolio } from './monitor-portfolio.js?v=68';
 import * as T from './assets/three.module.js';
 import { GLTFLoader } from './assets/GLTFLoader.js';
-import { journeyState, journeyTarget, advanceProgress, deskSeatState, leavingSeat, blendAngle, seatedFootTargets, ease, easeOutCubic, easeInOutCubic, damp, phase, WALK_METRES_PER_SECOND } from './journey-motion.mjs?v=64';
+import { journeyState, journeyTarget, advanceProgress, deskSeatState, leavingSeat, blendAngle, seatedFootTargets, ease, easeOutCubic, easeInOutCubic, damp, phase, WALK_METRES_PER_SECOND } from './journey-motion.mjs?v=68';
 import { buildMotionDatabase, createMotionMatcher } from './motion-match.mjs?v=39';
 (() => {
 const canvas=document.querySelector('#studio');
@@ -739,7 +740,7 @@ const dollyPts=[new T.Vector3(),new T.Vector3(-.35,1.55,.65),new T.Vector3(.25,1
 const gazePts=[new T.Vector3(),new T.Vector3(.62,1.05,-.95),new T.Vector3(.75,1.15,-1.35),monitorTarget.clone()],gazePath=new T.CatmullRomCurve3(gazePts,false,'centripetal');
 let last=performance.now();
 let facingS=null,prevDist=null,backing=0,locomotionBlend=0;
-document.querySelectorAll('a[href="#work"]').forEach(l=>l.addEventListener('click',e=>{e.preventDefault();visitStation('desk');}));const zonesEl=document.querySelector('#zones'),zonesLabel=zonesEl?.querySelector('span');let dest='desk',transfer=null,autoTour=false;
+document.querySelectorAll('a[href="#work"]').forEach(l=>l.addEventListener('click',e=>{e.preventDefault();visitStation('desk');}));const zonesEl=document.querySelector('#zones'),zonesLabel=zonesEl?.querySelector('span');let dest='desk',transfer=null,autoTour=false,pendingHome=false;
 const deskRoute=route.points.map(v=>v.clone()),benchRoute=[
   new T.Vector3(-1.6,.025,1.65),new T.Vector3(-.9,.025,1.55),new T.Vector3(.2,.025,1.45),
   new T.Vector3(1.6,.025,1.25),new T.Vector3(3.2,.025,.85),new T.Vector3(4.6,.025,.15),
@@ -768,17 +769,49 @@ function benchWork(w,t){
 }
 
 function endScroll(){return Math.max(0,journey.offsetHeight-innerHeight);}
+// Preserve the walked prefix and its incoming tangent when redirecting in the aisle.
+function redirectWalk(z){
+  const state=journeyState(progress,routeLength,walkDuration);
+  const current=route.getPointAt(state.travel);
+  const points=[];
+  const count=Math.max(2,Math.ceil(state.distance/.12));
+  for(let i=0;i<=count;i++)points.push(route.getPointAt(state.travel*i/count));
+  const tangent=route.getTangentAt(state.travel).multiplyScalar(backing?-1:1);
+  points.push(current.clone().addScaledVector(tangent,.25));
+  setDest(z);
+  const endpoint=route.getPointAt(1);
+  // Join the shared open aisle before approaching either station.
+  if(z==='bench'){
+    for(const x of [1.4,3.1,endpoint.x-.65])if(x>current.x+.4)points.push(new T.Vector3(x,.025,.85));
+  }else{
+    for(const x of [3.1,1.4,-.2])if(x<current.x-.4)points.push(new T.Vector3(x,.025,.85));
+  }
+  points.push(endpoint);
+  route=new T.CatmullRomCurve3(points,false,'centripetal');
+  routeLength=route.getLength();
+  // Locate the unchanged join on the new arc-length parameterization.
+  let nearest=0,error=Infinity;
+  for(let i=0;i<=2000;i++){const d=route.getPointAt(i/2000).distanceToSquared(current);if(d<error){error=d;nearest=i/2000;}}
+  let lo=.34,hi=.66;
+  for(let i=0;i<30;i++){const mid=(lo+hi)/2;if(journeyState(mid,routeLength,walkDuration).travel<nearest)lo=mid;else hi=mid;}
+  progress=(lo+hi)/2;prevDist=journeyState(progress,routeLength,walkDuration).distance;
+  backing=0;transfer={to:z,stage:'cross'};
+}
 function visitStation(z){
   if(transfer)return;autoTour=true;
   heldKeys.clear();
   if(paused){setDest(z);progress=1;prevDist=routeLength;facingS=z==='desk'?-Math.PI:null;}
   else if(progress<.3){if(z!==dest)setDest(z);}
-  else if(z!==dest){transfer={to:z,stage:'leave'};}
+  else if(z!==dest){
+    if(progress>=.34&&progress<.66&&!backing)redirectWalk(z);
+    else transfer={to:z,stage:progress>=.66?'leave':'arrive'};
+  }
   scrollTo({top:endScroll(),behavior:'instant'});
   scheduleFrame();
 }
 zonesEl?.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
   if(b.hasAttribute('data-home')){
+    if(transfer){pendingHome=true;return;}
     transfer=null;autoTour=false;setDest(dest);heldKeys.clear();
     motionMatcher?.reset(true);
     if(paused){progress=0;prevDist=0;facingS=null;}
@@ -791,22 +824,24 @@ function scheduleFrame(){if(!frameId&&!document.hidden&&!isProjectOpen())frameId
 function frame(now){frameId=0;if(document.hidden||isProjectOpen()||document.body.dataset.studio==='unavailable')return;scheduleFrame();const dt=Math.min((now-last)/1000,.05);last=now;if(printerMixer&&!paused)printerMixer.update(dt);
 let travelHeading=null,departingSeat=false;
 let target=journeyTarget(scrollY,journey.offsetHeight,innerHeight,autoTour);
+// A route switch must finish the current approach before unseating.
+if(transfer?.stage==='arrive'){target=1;if(readyToTransfer(progress))transfer.stage='leave';}
 if(!paused&&transfer?.stage==='leave'){
   target=.66;
   if(progress<=.6601){
     const start=route.getPointAt(1);
     setDest(transfer.to);
     const end=route.getPointAt(1);
-    route=new T.CatmullRomCurve3([
-      start,new T.Vector3(start.x-.55,.025,.75),new T.Vector3(transfer.to==='desk'?3.1:1.4,.025,.95),
-      new T.Vector3(transfer.to==='desk'?1.4:3.1,.025,.85),new T.Vector3(end.x-.65,.025,.35),end
-    ],false,'centripetal');
+    const deskPoint=transfer.to==='desk'?end:start,benchPoint=transfer.to==='bench'?end:start;
+    route=new T.CatmullRomCurve3(stationWaypoints(deskPoint.toArray(),benchPoint.toArray(),transfer.to).map(p=>new T.Vector3(...p)),false,'centripetal');
     routeLength=route.getLength();progress=.34;prevDist=0;transfer.stage='cross';
   }
 }
 if(transfer?.stage==='cross')target=1;
 if(!paused&&transfer?.stage==='cross'&&progress>.999){
-  setDest(dest);prevDist=routeLength;transfer=null;scrollTo({top:endScroll(),behavior:'instant'});
+  setDest(dest);prevDist=routeLength;transfer=null;
+  if(pendingHome){pendingHome=false;autoTour=false;target=0;scrollTo({top:0,behavior:'instant'});}
+  else scrollTo({top:endScroll(),behavior:'instant'});
 }
 if(!paused){clock+=dt;if(avatar||loadFailed){
   let next=advanceProgress(progress,target,dt);
@@ -879,12 +914,12 @@ scanLight.position.copy(person.position).add(new T.Vector3(0,.8,.3));scanLight.i
 eye.copy(person.position).add(new T.Vector3(0,eyeHeight,0));
 const seatFrame=dest==='desk'?phase(p,.59,.72,easeInOutCubic):0;
 behind.copy(eye).add(new T.Vector3(-.35-1.0*seatFrame,.13-.18*seatFrame,2.35+.65*seatFrame));
-const orbit=transfer?1:phase(p,.23,.48,easeInOutCubic);
+const orbit=phase(p,.23,.48,easeInOutCubic);
 cameraPosition.copy(opening).lerp(behind,orbit).add(arc.getPoint(orbit));
 if(mobile)cameraPosition.z+=.35*(1-orbit);
 gaze.copy(person.position).add(new T.Vector3(.1,1.1-.25*seatFrame-(mobile?.55*(1-orbit):0),0));
 const u=state.pov;
-if(u>0){dollyPts[0].copy(behind);dolly.points[0]=dollyPts[0];if(headBone){dollyPts[4].copy(headEye);dollyPts[4].x=person.position.x;if(dest==='bench'){dollyPts[4].set(BX-.45,1.68,-1.48);}dolly.points[4]=dollyPts[4];}cameraPosition.copy(dolly.getPoint(u));gazePts[0].copy(person.position).add(new T.Vector3(.1,1.1-.25*seatFrame,0));gaze.copy(gazePath.getPoint(u));if(dest==='desk'){gaze.y-=.10*u;gaze.z+=.17*u;}}
+if(u>0){dollyPts[0].copy(behind);dolly.points[0]=dollyPts[0];if(headBone){dollyPts[4].copy(headEye);dollyPts[4].x=person.position.x;if(dest==='bench'){dollyPts[4].set(BX-.45,1.82,-1.60);}dolly.points[4]=dollyPts[4];}cameraPosition.copy(dolly.getPoint(u));gazePts[0].copy(person.position).add(new T.Vector3(.1,1.1-.25*seatFrame,0));gaze.copy(gazePath.getPoint(u));if(dest==='desk'){gaze.y-=.10*u;gaze.z+=.17*u;}else{gaze.lerp(new T.Vector3(BX-.2,1.02,-2.12),phase(u,.55,1));}}
 // Rotate the view around the eye, preserving distance and avoiding vertical roll.
 const lookDirection=gaze.clone().sub(cameraPosition);
 lookDirection.applyAxisAngle(UPV,-sx*(dest==='bench'?1.0:.50)*state.screen);

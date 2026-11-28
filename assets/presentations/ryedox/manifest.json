@@ -1,0 +1,61 @@
+{
+  "id": "ryedox",
+  "cover": "assets/presentations/ryedox/cover.jpg",
+  "gallery": [
+    {
+      "src": "assets/presentations/ryedox/01.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 1"
+    },
+    {
+      "src": "assets/presentations/ryedox/02.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 2"
+    },
+    {
+      "src": "assets/presentations/ryedox/03.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 3"
+    },
+    {
+      "src": "assets/presentations/ryedox/04.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 4"
+    },
+    {
+      "src": "assets/presentations/ryedox/05.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 5"
+    },
+    {
+      "src": "assets/presentations/ryedox/06.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 6"
+    },
+    {
+      "src": "assets/presentations/ryedox/07.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 7"
+    },
+    {
+      "src": "assets/presentations/ryedox/08.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 8"
+    },
+    {
+      "src": "assets/presentations/ryedox/09.jpg",
+      "width": 1600,
+      "height": 447,
+      "name": "Presentation section 9"
+    }
+  ],
+  "presentationHeight": 14847
+}

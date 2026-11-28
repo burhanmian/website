@@ -1,0 +1,832 @@
+[
+  {
+    "id": "omegax",
+    "title": "OmegaX",
+    "category": "Digital experiences",
+    "summary": "An ongoing Atom Research project connecting specialist imaging models with an interface for inspecting predictions and evaluation.",
+    "caseStudy": "omegax.html",
+    "cover": "assets/omegax/workspace.webp",
+    "images": [
+      "assets/omegax/workspace.webp"
+    ],
+    "paragraphs": [
+      "OmegaX is a product of Atom Research that brings image inspection, specialist models, and evaluation into one local research workspace."
+    ],
+    "gallery": []
+  },
+  {
+    "id": "spectre",
+    "title": "Deveillance / Spectre I",
+    "category": "Hardware & Design",
+    "summary": "A portable privacy-hardware concept exploring local-first control and human agency.",
+    "images": [
+      "assets/presentations/spectre/cover.jpg"
+    ],
+    "paragraphs": [
+      "Spectre I responds to the presence of always-on microphones and recording devices. The hardware direction focuses on portability, local-first engineering, and a physical interface people can understand.",
+      "The presentation follows the enclosure from concept studies to a final form, including its perforated surface, haptic touch interaction, environmental calibration concept, and 3D workflow."
+    ],
+    "gallery": [
+      {
+        "src": "assets/presentations/spectre/01.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 1"
+      },
+      {
+        "src": "assets/presentations/spectre/02.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 2"
+      },
+      {
+        "src": "assets/presentations/spectre/03.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 3"
+      },
+      {
+        "src": "assets/presentations/spectre/04.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 4"
+      },
+      {
+        "src": "assets/presentations/spectre/05.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 5"
+      }
+    ],
+    "cover": "assets/presentations/spectre/cover.jpg",
+    "sections": [
+      {
+        "title": "Design brief",
+        "text": "Spectre I responds to the presence of always-on microphones and recording devices. The hardware direction focuses on portability, local-first engineering, and a physical interface people can understand."
+      },
+      {
+        "title": "Concept development",
+        "text": "The presentation follows the enclosure from concept studies to a final form, including its perforated surface, haptic touch interaction, environmental calibration concept, and 3D workflow."
+      }
+    ],
+    "presentationLayout": "continuous",
+    "presentationSource": "PDF presentation",
+    "thumbnail": {
+      "width": 1600,
+      "height": 900,
+      "sources": [
+        {
+          "src": "assets/thumbnails/spectre-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/thumbnails/spectre-800.webp",
+          "width": 800
+        },
+        {
+          "src": "assets/thumbnails/spectre-1280.webp",
+          "width": 1280
+        }
+      ]
+    }
+  },
+  {
+    "id": "cara",
+    "title": "CARA",
+    "category": "Hardware & Design",
+    "summary": "A voice-controlled robotic arm designed to help people with limited mobility retrieve everyday objects.",
+    "images": [
+      "assets/presentations/cara/cover.jpg"
+    ],
+    "paragraphs": [
+      "Reaching for water or picking up a phone can require another person\u2019s help. CARA explores how a robotic arm could support these everyday tasks at home or in a clinical setting.",
+      "The proposed pipeline connects speech recognition and Gemini 1.5 Pro with object detection, spatial coordinates, inverse kinematics, and motor commands. A laptop handles vision and language processing; an ESP32 controls the arm over a REST API and Wi-Fi connection.",
+      "The presentation documents the parallel gripper, geometric inverse kinematics, trajectory planning, and object-dependent grip."
+    ],
+    "gallery": [
+      {
+        "src": "assets/presentations/cara/01.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 1"
+      },
+      {
+        "src": "assets/presentations/cara/02.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 2"
+      },
+      {
+        "src": "assets/presentations/cara/03.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 3"
+      },
+      {
+        "src": "assets/presentations/cara/04.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 4"
+      },
+      {
+        "src": "assets/presentations/cara/05.jpg",
+        "width": 1600,
+        "height": 909,
+        "name": "Presentation section 5"
+      }
+    ],
+    "cover": "assets/presentations/cara/cover.jpg",
+    "sections": [
+      {
+        "title": "The problem",
+        "text": "Reaching for water or picking up a phone can require another person\u2019s help. CARA explores how a robotic arm could support these everyday tasks at home or in a clinical setting."
+      },
+      {
+        "title": "From voice to movement",
+        "text": "The proposed pipeline connects speech recognition and Gemini 1.5 Pro with object detection, spatial coordinates, inverse kinematics, and motor commands. A laptop handles vision and language processing; an ESP32 controls the arm over a REST API and Wi-Fi connection."
+      },
+      {
+        "title": "Hardware and control",
+        "text": "The presentation documents the parallel gripper, geometric inverse kinematics, trajectory planning, and object-dependent grip."
+      }
+    ],
+    "presentationLayout": "continuous",
+    "presentationSource": "PDF presentation",
+    "thumbnail": {
+      "width": 1600,
+      "height": 900,
+      "sources": [
+        {
+          "src": "assets/thumbnails/cara-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/thumbnails/cara-800.webp",
+          "width": 800
+        },
+        {
+          "src": "assets/thumbnails/cara-1280.webp",
+          "width": 1280
+        }
+      ]
+    }
+  },
+  {
+    "id": "irontwin",
+    "title": "Iron Twin",
+    "category": "Digital experiences",
+    "summary": "A factory digital-twin interface connecting the 3D shop floor with machine status, production data, and dashboards.",
+    "images": [
+      "assets/presentations/irontwin/cover.jpg"
+    ],
+    "paragraphs": [
+      "Iron Twin brings the virtual factory, machines, workforce, dashboards, and an AI assistant into one interface. Production output, inventory, efficiency, and quality are shown alongside the 3D environment.",
+      "The design lets operators move from a plant-wide view to individual machines and their status, performance, and maintenance context. The OS concept also explores conversational summaries and daily reporting."
+    ],
+    "gallery": [
+      {
+        "src": "assets/presentations/irontwin/01.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 1"
+      },
+      {
+        "src": "assets/presentations/irontwin/02.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 2"
+      },
+      {
+        "src": "assets/presentations/irontwin/03.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 3"
+      },
+      {
+        "src": "assets/presentations/irontwin/04.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 4"
+      },
+      {
+        "src": "assets/presentations/irontwin/05.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 5"
+      },
+      {
+        "src": "assets/presentations/irontwin/06.jpg",
+        "width": 1600,
+        "height": 900,
+        "name": "Presentation section 6"
+      }
+    ],
+    "cover": "assets/presentations/irontwin/cover.jpg",
+    "sections": [
+      {
+        "title": "The interface",
+        "text": "Iron Twin brings the virtual factory, machines, workforce, dashboards, and an AI assistant into one interface. Production output, inventory, efficiency, and quality are shown alongside the 3D environment."
+      },
+      {
+        "title": "From overview to detail",
+        "text": "The design lets operators move from a plant-wide view to individual machines and their status, performance, and maintenance context. The OS concept also explores conversational summaries and daily reporting."
+      }
+    ],
+    "presentationLayout": "continuous",
+    "presentationSource": "PDF presentation",
+    "thumbnail": {
+      "width": 1600,
+      "height": 900,
+      "sources": [
+        {
+          "src": "assets/thumbnails/irontwin-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/thumbnails/irontwin-800.webp",
+          "width": 800
+        },
+        {
+          "src": "assets/thumbnails/irontwin-1280.webp",
+          "width": 1280
+        }
+      ]
+    }
+  },
+  {
+    "id": "undaunted",
+    "title": "Undaunted",
+    "category": "Games & worlds",
+    "summary": "A stealth-action survival game and undergraduate thesis exploring game-based learning in Unreal Engine.",
+    "images": [
+      "assets/presentations/undaunted/cover.jpg"
+    ],
+    "paragraphs": [
+      "A teenage boy wakes inside a facility and must escape its corridors and hostile experiments. First- and third-person perspectives change how close the player feels to the danger.",
+      "The project asks whether learning can be built into the decisions a player makes to survive, rather than presented separately from the game.",
+      "The main character began with a photogrammetry scan of my own face, developed through Mesh to MetaHuman and Blender. Lighting supports stealth: exposed areas create risk, while shadows offer cover.",
+      "The presentation includes environment concepts, Unreal workflows, UI design, Blueprint systems, cutscenes, enemy detection, and in-game screenshots."
+    ],
+    "gallery": [
+      {
+        "src": "assets/presentations/undaunted/01.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 1"
+      },
+      {
+        "src": "assets/presentations/undaunted/02.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 2"
+      },
+      {
+        "src": "assets/presentations/undaunted/03.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 3"
+      },
+      {
+        "src": "assets/presentations/undaunted/04.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 4"
+      },
+      {
+        "src": "assets/presentations/undaunted/05.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 5"
+      },
+      {
+        "src": "assets/presentations/undaunted/06.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 6"
+      },
+      {
+        "src": "assets/presentations/undaunted/07.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 7"
+      },
+      {
+        "src": "assets/presentations/undaunted/08.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 8"
+      },
+      {
+        "src": "assets/presentations/undaunted/09.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 9"
+      },
+      {
+        "src": "assets/presentations/undaunted/10.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 10"
+      },
+      {
+        "src": "assets/presentations/undaunted/11.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 11"
+      },
+      {
+        "src": "assets/presentations/undaunted/12.jpg",
+        "width": 1600,
+        "height": 5,
+        "name": "Presentation section 12"
+      }
+    ],
+    "cover": "assets/presentations/undaunted/cover.jpg",
+    "sections": [
+      {
+        "title": "The game",
+        "text": "A teenage boy wakes inside a facility and must escape its corridors and hostile experiments. First- and third-person perspectives change how close the player feels to the danger."
+      },
+      {
+        "title": "Research question",
+        "text": "The project asks whether learning can be built into the decisions a player makes to survive, rather than presented separately from the game."
+      },
+      {
+        "title": "Character and environment",
+        "text": "The main character began with a photogrammetry scan of my own face, developed through Mesh to MetaHuman and Blender. Lighting supports stealth: exposed areas create risk, while shadows offer cover."
+      },
+      {
+        "title": "Implementation",
+        "text": "The presentation includes environment concepts, Unreal workflows, UI design, Blueprint systems, cutscenes, enemy detection, and in-game screenshots."
+      }
+    ],
+    "presentationLayout": "continuous",
+    "presentationSource": "PDF presentation",
+    "thumbnail": {
+      "width": 1600,
+      "height": 900,
+      "sources": [
+        {
+          "src": "assets/thumbnails/undaunted-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/thumbnails/undaunted-800.webp",
+          "width": 800
+        },
+        {
+          "src": "assets/thumbnails/undaunted-1280.webp",
+          "width": 1280
+        }
+      ]
+    }
+  },
+  {
+    "id": "volkron",
+    "title": "Volkron",
+    "category": "Games & worlds",
+    "summary": "A creature-design study of an apex predator adapted to an acidic alien environment.",
+    "images": [
+      "assets/presentations/volkron/cover.jpg"
+    ],
+    "paragraphs": [
+      "Inspired by Gollum, Volkron is designed for an acidic planet. Its leathery skin, elongated fangs, claws, and four-limbed movement connect its appearance to its habitat and hunting behaviour.",
+      "The study documents modelling, UV work, texture painting, and final renders using ZBrush, Substance, and Photoshop. Anatomical callouts explain its damaged eyesight, echolocation, and acid-resistant skin."
+    ],
+    "gallery": [
+      {
+        "src": "assets/presentations/volkron/01.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 1"
+      },
+      {
+        "src": "assets/presentations/volkron/02.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 2"
+      },
+      {
+        "src": "assets/presentations/volkron/03.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 3"
+      },
+      {
+        "src": "assets/presentations/volkron/04.jpg",
+        "width": 1600,
+        "height": 900,
+        "name": "Presentation section 4"
+      }
+    ],
+    "cover": "assets/presentations/volkron/cover.jpg",
+    "sections": [
+      {
+        "title": "Creature concept",
+        "text": "Inspired by Gollum, Volkron is designed for an acidic planet. Its leathery skin, elongated fangs, claws, and four-limbed movement connect its appearance to its habitat and hunting behaviour."
+      },
+      {
+        "title": "Making the character",
+        "text": "The study documents modelling, UV work, texture painting, and final renders using ZBrush, Substance, and Photoshop. Anatomical callouts explain its damaged eyesight, echolocation, and acid-resistant skin."
+      }
+    ],
+    "presentationLayout": "continuous",
+    "presentationSource": "PDF presentation",
+    "thumbnail": {
+      "width": 1600,
+      "height": 900,
+      "sources": [
+        {
+          "src": "assets/thumbnails/volkron-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/thumbnails/volkron-800.webp",
+          "width": 800
+        },
+        {
+          "src": "assets/thumbnails/volkron-1280.webp",
+          "width": 1280
+        }
+      ]
+    }
+  },
+  {
+    "id": "wallet",
+    "title": "Vanta Vault",
+    "category": "Hardware & Design",
+    "summary": "A compact wallet study, developed through 3D modelling and product visualization.",
+    "images": [
+      "assets/figma/vanta-vault-cover.png",
+      "assets/figma/wallet-raw-1.jpg",
+      "assets/figma/wallet-raw-2.jpg"
+    ],
+    "paragraphs": [
+      "A minimalist, RFID-blocking front-pocket wallet designed to replace bulky traditional wallets, holding 1\u201312 cards and cash.",
+      "The design was built from scratch in Blender. I was given the wallet and using that as reference I started designing the 3D Model"
+    ],
+    "gallery": [
+      {
+        "src": "assets/figma/wallet-img1.jpg",
+        "name": "img1"
+      },
+      {
+        "src": "assets/figma/wallet-img7.jpg",
+        "name": "img7"
+      },
+      {
+        "src": "assets/figma/wallet-imgPhoto2024070516191422.jpg",
+        "name": "imgPhoto2024070516191422"
+      },
+      {
+        "src": "assets/figma/wallet-imgImage48.jpg",
+        "name": "imgImage48"
+      },
+      {
+        "src": "assets/figma/wallet-imgVantaVaultCover11.jpg",
+        "name": "imgVantaVaultCover11"
+      },
+      {
+        "src": "assets/figma/wallet-img6.jpg",
+        "name": "img6"
+      },
+      {
+        "src": "assets/figma/wallet-imgPostRenderTextWithoutText011.jpg",
+        "name": "imgPostRenderTextWithoutText011"
+      },
+      {
+        "src": "assets/figma/wallet-imgPto42.jpg",
+        "name": "imgPto42"
+      },
+      {
+        "src": "assets/figma/wallet-imgPostRenderText071.jpg",
+        "name": "imgPostRenderText071"
+      },
+      {
+        "src": "assets/figma/wallet-imgPostRenderText021.jpg",
+        "name": "imgPostRenderText021"
+      },
+      {
+        "src": "assets/figma/wallet-img970X60011.jpg",
+        "name": "img970X60011"
+      },
+      {
+        "src": "assets/figma/wallet-img970X60031.jpg",
+        "name": "img970X60031"
+      },
+      {
+        "src": "assets/figma/wallet-imgTal010201.jpg",
+        "name": "imgTal010201"
+      },
+      {
+        "src": "assets/figma/wallet-imgImage36.jpg",
+        "name": "imgImage36"
+      },
+      {
+        "src": "assets/figma/wallet-imgImage43.jpg",
+        "name": "imgImage43"
+      },
+      {
+        "src": "assets/figma/wallet-imgImage45.jpg",
+        "name": "imgImage45"
+      },
+      {
+        "src": "assets/figma/wallet-imgImage37.jpg",
+        "name": "imgImage37"
+      },
+      {
+        "src": "assets/figma/wallet-imgImage41.jpg",
+        "name": "imgImage41"
+      },
+      {
+        "src": "assets/figma/wallet-imgPhoto202407142358432.jpg",
+        "name": "imgPhoto202407142358432"
+      },
+      {
+        "src": "assets/figma/wallet-imgImage38.jpg",
+        "name": "imgImage38"
+      },
+      {
+        "src": "assets/figma/wallet-imgPhoto2024070516191423.jpg",
+        "name": "imgPhoto2024070516191423"
+      },
+      {
+        "src": "assets/figma/wallet-imgPhoto202407051619142.jpg",
+        "name": "imgPhoto202407051619142"
+      },
+      {
+        "src": "assets/figma/wallet-imgPhoto202407071720041.jpg",
+        "name": "imgPhoto202407071720041"
+      }
+    ],
+    "cover": "assets/figma/vanta-vault-cover.png",
+    "thumbnail": {
+      "width": 1166,
+      "height": 656,
+      "sources": [
+        {
+          "src": "assets/thumbnails/wallet-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/thumbnails/wallet-800.webp",
+          "width": 800
+        },
+        {
+          "src": "assets/thumbnails/wallet-1166.webp",
+          "width": 1166
+        }
+      ]
+    }
+  },
+  {
+    "id": "ryedox",
+    "images": [
+      "assets/presentations/ryedox/cover.jpg"
+    ],
+    "paragraphs": [
+      "Ryedox explores a clearer booking experience for commuters, students, and travellers, with attention to price transparency, pickup accuracy, and driver information.",
+      "The case study includes competitor research, jobs-to-be-done, a student persona, a customer journey map, information architecture, and low-fidelity wireframes.",
+      "The screens cover account setup, route entry, ride comparison, driver profiles, live arrival status, payment, and post-ride feedback. The proposed solutions include editable pickup points, fare previews, and clearer booking confirmations.",
+      "A DM Sans-based visual system brings together orange accents, reusable buttons, input fields, and ride-selection components. This is a design case study; the sample fares and app-store screens are mockups."
+    ],
+    "title": "Ryedox",
+    "category": "Digital experiences",
+    "summary": "A ride-booking UX/UI case study covering pickup, driver selection, fares, and payment.",
+    "sections": [
+      {
+        "title": "Design focus",
+        "text": "Ryedox explores a clearer booking experience for commuters, students, and travellers, with attention to price transparency, pickup accuracy, and driver information."
+      },
+      {
+        "title": "Research and process",
+        "text": "The case study includes competitor research, jobs-to-be-done, a student persona, a customer journey map, information architecture, and low-fidelity wireframes."
+      },
+      {
+        "title": "Key flows",
+        "text": "The screens cover account setup, route entry, ride comparison, driver profiles, live arrival status, payment, and post-ride feedback. The proposed solutions include editable pickup points, fare previews, and clearer booking confirmations."
+      },
+      {
+        "title": "Design system",
+        "text": "A DM Sans-based visual system brings together orange accents, reusable buttons, input fields, and ride-selection components. This is a design case study; the sample fares and app-store screens are mockups."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "assets/presentations/ryedox/01.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 1"
+      },
+      {
+        "src": "assets/presentations/ryedox/02.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 2"
+      },
+      {
+        "src": "assets/presentations/ryedox/03.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 3"
+      },
+      {
+        "src": "assets/presentations/ryedox/04.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 4"
+      },
+      {
+        "src": "assets/presentations/ryedox/05.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 5"
+      },
+      {
+        "src": "assets/presentations/ryedox/06.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 6"
+      },
+      {
+        "src": "assets/presentations/ryedox/07.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 7"
+      },
+      {
+        "src": "assets/presentations/ryedox/08.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 8"
+      },
+      {
+        "src": "assets/presentations/ryedox/09.jpg",
+        "width": 1600,
+        "height": 447,
+        "name": "Presentation section 9"
+      }
+    ],
+    "presentationLayout": "continuous",
+    "presentationSource": "PDF presentation",
+    "cover": "assets/presentations/ryedox/cover.jpg",
+    "thumbnail": {
+      "width": 1600,
+      "height": 1056,
+      "sources": [
+        {
+          "src": "assets/thumbnails/ryedox-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/thumbnails/ryedox-800.webp",
+          "width": 800
+        },
+        {
+          "src": "assets/thumbnails/ryedox-1280.webp",
+          "width": 1280
+        }
+      ]
+    }
+  },
+  {
+    "id": "swift",
+    "images": [
+      "assets/presentations/swift/cover.jpg"
+    ],
+    "paragraphs": [
+      "Swift Pay explores everyday money-management flows for freelancers, employees, and small-business owners. The design focuses on understanding who receives a payment and what happens after it is sent.",
+      "The presentation includes personas, competitor analysis, jobs-to-be-done, user flows, and a customer journey map. It identifies friction around verification, transfer confirmation, privacy, and payment status.",
+      "The screens cover onboarding, bank and card setup, pay/request flows, transaction history, personal and organisation profiles, and an exploration of crypto purchase and sale interfaces.",
+      "The deck presents more than 100 screens and 60 components. The payment details and app-store screens are illustrative mockups."
+    ],
+    "title": "Swift Pay",
+    "category": "Digital experiences",
+    "summary": "A payment-app UX/UI case study focused on onboarding, transfers, transaction clarity, and account controls.",
+    "sections": [
+      {
+        "title": "Design focus",
+        "text": "Swift Pay explores everyday money-management flows for freelancers, employees, and small-business owners. The design focuses on understanding who receives a payment and what happens after it is sent."
+      },
+      {
+        "title": "Research and process",
+        "text": "The presentation includes personas, competitor analysis, jobs-to-be-done, user flows, and a customer journey map. It identifies friction around verification, transfer confirmation, privacy, and payment status."
+      },
+      {
+        "title": "The experience",
+        "text": "The screens cover onboarding, bank and card setup, pay/request flows, transaction history, personal and organisation profiles, and an exploration of crypto purchase and sale interfaces."
+      },
+      {
+        "title": "Design deliverables",
+        "text": "The deck presents more than 100 screens and 60 components. The payment details and app-store screens are illustrative mockups."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "assets/presentations/swift/01.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 1"
+      },
+      {
+        "src": "assets/presentations/swift/02.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 2"
+      },
+      {
+        "src": "assets/presentations/swift/03.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 3"
+      },
+      {
+        "src": "assets/presentations/swift/04.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 4"
+      },
+      {
+        "src": "assets/presentations/swift/05.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 5"
+      },
+      {
+        "src": "assets/presentations/swift/06.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 6"
+      },
+      {
+        "src": "assets/presentations/swift/07.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 7"
+      },
+      {
+        "src": "assets/presentations/swift/08.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 8"
+      },
+      {
+        "src": "assets/presentations/swift/09.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 9"
+      },
+      {
+        "src": "assets/presentations/swift/10.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 10"
+      },
+      {
+        "src": "assets/presentations/swift/11.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 11"
+      },
+      {
+        "src": "assets/presentations/swift/12.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 12"
+      },
+      {
+        "src": "assets/presentations/swift/13.jpg",
+        "width": 1600,
+        "height": 1800,
+        "name": "Presentation section 13"
+      },
+      {
+        "src": "assets/presentations/swift/14.jpg",
+        "width": 1600,
+        "height": 1076,
+        "name": "Presentation section 14"
+      }
+    ],
+    "presentationLayout": "continuous",
+    "presentationSource": "PDF presentation",
+    "cover": "assets/presentations/swift/cover.jpg",
+    "thumbnail": {
+      "width": 1600,
+      "height": 1216,
+      "sources": [
+        {
+          "src": "assets/thumbnails/swift-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/thumbnails/swift-800.webp",
+          "width": 800
+        },
+        {
+          "src": "assets/thumbnails/swift-1280.webp",
+          "width": 1280
+        }
+      ]
+    }
+  }
+]

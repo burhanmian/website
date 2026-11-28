@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Taking things apart",
+    "text": "At eight, I opened a car engine with my father. I’d always taken toys apart—now I was learning how to fix something real.",
+    "image": "assets/story/01-curiosity.png",
+    "alt": "A father showing an engine part to his young son.",
+    "year": "2009"
+  },
+  {
+    "title": "Making together",
+    "text": "At my mother’s workplace, Fountain House in Lahore, I ran a bag-making workshop for children with Down syndrome. We made things together.",
+    "image": "assets/story/02-community.png",
+    "alt": "A teenager and children making cloth bags together around a table.",
+    "year": "2013–2014"
+  },
+  {
+    "title": "Showing up",
+    "text": "During COVID lockdowns, I helped get essentials and medicines to more than 500 families. Community meant showing up when it mattered.",
+    "image": "assets/story/04-relief-masked.png",
+    "alt": "Masked volunteers sharing groceries and supplies with a family.",
+    "year": "2020–2022"
+  },
+  {
+    "title": "Building worlds with purpose",
+    "text": "I built factory and human digital twins, then made Undaunted for my thesis—a survival game built around learning through play.",
+    "image": "assets/story/05-worlds.png",
+    "alt": "A designer building a game environment and factory digital twin at his workstation.",
+    "year": "2022–2024"
+  },
+  {
+    "title": "Finding my people",
+    "text": "In 2023, I became a co-lead of Lahore’s Unreal community. I brought people together through events, shared experiments, and a love of making.",
+    "image": "assets/story/03-unreal.png",
+    "alt": "A young game designer sharing a 3D project with a small community meetup.",
+    "year": "2023"
+  },
+  {
+    "title": "What comes next",
+    "text": "Today, I work on digital twins and therapeutic XR, exploring experiences for anxiety, stress, and pain. I also teach, lead SAAF Trust, and keep building with my community.",
+    "image": "assets/story/06-xr.png",
+    "alt": "An XR designer observing and discussing a virtual reality prototype with a participant.",
+    "year": "Today"
+  }
+]

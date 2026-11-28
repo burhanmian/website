@@ -1,4 +1,4 @@
-import {openArchive} from './project-view.js?v=68';
+import {openArchive} from './project-view.js?v=74';
 let loading;
 export async function startStudio(station='desk'){
  if(document.body.dataset.studio==='unavailable')throw Error('Reload this page to restart the 3D room, or browse the projects without it.');
@@ -14,7 +14,7 @@ export async function startStudio(station='desk'){
    });
    // Attach a handler immediately so a module failure cannot leave an unhandled ready promise.
    ready.catch(()=>{});
-   try{await import('./studio.js?v=68');}catch(error){document.dispatchEvent(new Event('studio-error'));throw error;}await ready;
+   try{await import('./studio.js?v=74');}catch(error){document.dispatchEvent(new Event('studio-error'));throw error;}await ready;
    document.body.dataset.studio='ready';
   })().catch(error=>{document.body.dataset.studio='unavailable';throw error;});
  }

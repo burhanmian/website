@@ -1,0 +1,91 @@
+{
+  "id": "swift",
+  "cover": "assets/presentations/swift/cover.jpg",
+  "gallery": [
+    {
+      "src": "assets/presentations/swift/01.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 1"
+    },
+    {
+      "src": "assets/presentations/swift/02.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 2"
+    },
+    {
+      "src": "assets/presentations/swift/03.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 3"
+    },
+    {
+      "src": "assets/presentations/swift/04.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 4"
+    },
+    {
+      "src": "assets/presentations/swift/05.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 5"
+    },
+    {
+      "src": "assets/presentations/swift/06.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 6"
+    },
+    {
+      "src": "assets/presentations/swift/07.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 7"
+    },
+    {
+      "src": "assets/presentations/swift/08.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 8"
+    },
+    {
+      "src": "assets/presentations/swift/09.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 9"
+    },
+    {
+      "src": "assets/presentations/swift/10.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 10"
+    },
+    {
+      "src": "assets/presentations/swift/11.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 11"
+    },
+    {
+      "src": "assets/presentations/swift/12.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 12"
+    },
+    {
+      "src": "assets/presentations/swift/13.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 13"
+    },
+    {
+      "src": "assets/presentations/swift/14.jpg",
+      "width": 1600,
+      "height": 1076,
+      "name": "Presentation section 14"
+    }
+  ],
+  "presentationHeight": 24476
+}

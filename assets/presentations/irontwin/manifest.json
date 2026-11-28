@@ -1,0 +1,43 @@
+{
+  "id": "irontwin",
+  "cover": "assets/presentations/irontwin/cover.jpg",
+  "gallery": [
+    {
+      "src": "assets/presentations/irontwin/01.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 1"
+    },
+    {
+      "src": "assets/presentations/irontwin/02.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 2"
+    },
+    {
+      "src": "assets/presentations/irontwin/03.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 3"
+    },
+    {
+      "src": "assets/presentations/irontwin/04.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 4"
+    },
+    {
+      "src": "assets/presentations/irontwin/05.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 5"
+    },
+    {
+      "src": "assets/presentations/irontwin/06.jpg",
+      "width": 1600,
+      "height": 900,
+      "name": "Presentation section 6"
+    }
+  ],
+  "presentationHeight": 9900
+}

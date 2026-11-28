@@ -1,10 +1,10 @@
-import {stationWaypoints,readyToTransfer} from './station-route.mjs?v=68';
-import {isProjectOpen} from './project-view.js?v=68';
-import {createHardwareProjects} from './hardware-projects.js?v=68';
-import { createMonitorPortfolio } from './monitor-portfolio.js?v=68';
+import {stationWaypoints,readyToTransfer} from './station-route.mjs?v=74';
+import {isProjectOpen} from './project-view.js?v=74';
+import {createHardwareProjects} from './hardware-projects.js?v=74';
+import { createMonitorPortfolio } from './monitor-portfolio.js?v=74';
 import * as T from './assets/three.module.js';
 import { GLTFLoader } from './assets/GLTFLoader.js';
-import { journeyState, journeyTarget, advanceProgress, deskSeatState, leavingSeat, blendAngle, seatedFootTargets, ease, easeOutCubic, easeInOutCubic, damp, phase, WALK_METRES_PER_SECOND } from './journey-motion.mjs?v=68';
+import { journeyState, journeyTarget, advanceProgress, deskSeatState, leavingSeat, blendAngle, seatedFootTargets, ease, easeOutCubic, easeInOutCubic, damp, phase, WALK_METRES_PER_SECOND } from './journey-motion.mjs?v=74';
 import { buildMotionDatabase, createMotionMatcher } from './motion-match.mjs?v=39';
 (() => {
 const canvas=document.querySelector('#studio');
@@ -111,7 +111,11 @@ for(let i=0;i<5;i++){const a=i*Math.PI*2/5,len=.3;const arm=box('chair-leg',len,
 cyl('caster-stem',.008,.04,Math.sin(a)*len,.075,Math.cos(a)*len,chrome,chair);const w=ball('wheel',.032,Math.sin(a)*len,.035,Math.cos(a)*len,plastic,chair);w.scale.set(1,1,.7);}}
 for(const y of[.62,1.4,2.18])box('shelf',1.25,.07,.4,-2.45,y,-2.15,wood);for(let i=0;i<6;i++){const colors=['#c7a06f','#4c6b55','#d9d3b8'];box('book',.11,.36+(i%3)*.06,.23,-2.95+i*.15,.85,-2.15,mat(colors[i%3]));}
 box('hardware-board',.56,.28,.12,-2.54,1.58,-2.14,green);for(let i=0;i<4;i++)box('chip',.07,.03,.06,-2.7+i*.11,1.75,-2.14,dark);cyl('sensor',.12,.2,-2.14,2.32,-2.15,bone);
-box('game-poster-frame',.74,1.0,.04,-.88,2.2,-2.395,dark);box('game-poster',.68,.94,.01,-.88,2.2,-2.37,label('UNDAUNTED\nGame design',.68,.94));
+// User's full 2:3 Undaunted poster, fitted to a matching portrait frame.
+const posterMap=new T.TextureLoader().load('./assets/art/undaunted-wall-poster.jpg');
+posterMap.encoding=T.sRGBEncoding;posterMap.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy());
+box('game-poster-frame',.74,1.08,.04,-.88,2.2,-2.395,dark);
+box('game-poster',.68,1.02,.01,-.88,2.2,-2.37,new T.MeshStandardMaterial({map:posterMap,roughness:.85,metalness:0,emissive:'#ffffff',emissiveMap:posterMap,emissiveIntensity:.12}));
 const football=ball('football',.11,2.35,.11,1.5,bone);for(let i=0;i<8;i++){let a=i*Math.PI/4;const patch=new T.Mesh(new T.CircleGeometry(.037,5),dark);patch.position.set(Math.sin(a)*.109,Math.cos(a)*.075,.06);patch.lookAt(patch.position.clone().multiplyScalar(2));football.add(patch);}
 {const potMat=physical('#b7a07a',{roughness:.62,clearcoat:.15}),soil=mat('#2a2218',.95),stemMat=mat('#355039',.7);
  const leafMat=physical('#3d5c3d',{roughness:.72,clearcoat:.2,side:T.DoubleSide});
@@ -609,7 +613,12 @@ cyl('coffee-table-top',.5,.05,3.1,.405,2.6,oak);for(const [ox,oz] of[[-.28,-.28]
 box('coffee-book',.3,.035,.22,3.0,.46,2.6,mat('#3f7cc4',.8));box('coffee-book2',.26,.028,.19,3.02,.492,2.6,mat('#d4553d',.8));cyl('coffee-cup',.04,.075,3.3,.48,2.65,mat('#e5e1d8',.4));
 cyl('floor-lamp-base',.14,.03,4.6,.015,4.1,blk);cyl('floor-lamp-pole',.012,1.55,4.6,.79,4.1,blk);{const sh=new T.Mesh(new T.CylinderGeometry(.16,.24,.28,32,1,true),new T.MeshStandardMaterial({color:'#f2dfba',side:T.DoubleSide,emissive:'#ffd9a0',emissiveIntensity:.65,roughness:.9}));sh.position.set(4.6,1.62,4.1);world.add(sh);const fl=new T.PointLight('#ffcf8a',.65,5,2);fl.position.set(4.6,1.58,4.1);world.add(fl);}
 box('sofa-rug',2.6,.012,1.9,3.1,.006,3.1,mat('#7a4f3c',.95));
-const frames=[[2.55,2.15,'Kage','#2d4a52'],[3.3,1.9,'Seijaku','#52432d'],[3.95,2.3,'Unreal','#2d3f52']];for(const [fx,fy,ft,fc] of frames){box('wall-frame',.5,.65,.04,fx,fy,-2.4,mat('#1b1b1b',.4));box('wall-art',.42,.57,.01,fx,fy,-2.375,mat(fc,.8));}
+// Landscape gameplay still in the second wall display, nearest the computer.
+const gameplayMap=new T.TextureLoader().load('./assets/art/undaunted-gameplay-wall.jpg');
+gameplayMap.encoding=T.sRGBEncoding;gameplayMap.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy());
+box('gameplay-photo-frame',.74,.4284375,.04,2.55,2.15,-2.4,mat('#1b1b1b',.4));
+box('gameplay-photo',.66,.348046875,.01,2.55,2.15,-2.375,new T.MeshStandardMaterial({map:gameplayMap,roughness:.85,metalness:0,emissive:'#ffffff',emissiveMap:gameplayMap,emissiveIntensity:.12}));
+const frames=[[3.3,1.9,'Seijaku','#52432d'],[3.95,2.3,'Unreal','#2d3f52']];for(const [fx,fy,ft,fc] of frames){box('wall-frame',.5,.65,.04,fx,fy,-2.4,mat('#1b1b1b',.4));box('wall-art',.42,.57,.01,fx,fy,-2.375,mat(fc,.8));}
 box('wall-shelf-r',1.2,.04,.24,8.38,1.9,1.0,oak).rotation.y=Math.PI/2;box('wall-shelf-r2',1.2,.04,.24,8.38,1.45,1.0,oak).rotation.y=Math.PI/2;
 for(let k=0;k<5;k++){box('shelf-book',.05,.22+(k%3)*.04,.17,8.36,2.03+(k%3)*.02,.6+k*.07,mat(['#d4553d','#3f7cc4','#5a9a5c','#e3b341','#8b6cc1'][k],.8));}
 cyl('globe-stand',.015,.08,8.36,1.49,1.2,brass);ball('globe',.09,8.36,1.61,1.2,mat('#3f7cc4',.5));

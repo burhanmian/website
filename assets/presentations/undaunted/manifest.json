@@ -1,0 +1,79 @@
+{
+  "id": "undaunted",
+  "cover": "assets/presentations/undaunted/cover.jpg",
+  "gallery": [
+    {
+      "src": "assets/presentations/undaunted/01.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 1"
+    },
+    {
+      "src": "assets/presentations/undaunted/02.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 2"
+    },
+    {
+      "src": "assets/presentations/undaunted/03.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 3"
+    },
+    {
+      "src": "assets/presentations/undaunted/04.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 4"
+    },
+    {
+      "src": "assets/presentations/undaunted/05.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 5"
+    },
+    {
+      "src": "assets/presentations/undaunted/06.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 6"
+    },
+    {
+      "src": "assets/presentations/undaunted/07.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 7"
+    },
+    {
+      "src": "assets/presentations/undaunted/08.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 8"
+    },
+    {
+      "src": "assets/presentations/undaunted/09.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 9"
+    },
+    {
+      "src": "assets/presentations/undaunted/10.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 10"
+    },
+    {
+      "src": "assets/presentations/undaunted/11.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 11"
+    },
+    {
+      "src": "assets/presentations/undaunted/12.jpg",
+      "width": 1600,
+      "height": 5,
+      "name": "Presentation section 12"
+    }
+  ],
+  "presentationHeight": 19805
+}

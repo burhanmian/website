@@ -1,0 +1,37 @@
+{
+  "id": "spectre",
+  "cover": "assets/presentations/spectre/cover.jpg",
+  "gallery": [
+    {
+      "src": "assets/presentations/spectre/01.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 1"
+    },
+    {
+      "src": "assets/presentations/spectre/02.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 2"
+    },
+    {
+      "src": "assets/presentations/spectre/03.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 3"
+    },
+    {
+      "src": "assets/presentations/spectre/04.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 4"
+    },
+    {
+      "src": "assets/presentations/spectre/05.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 5"
+    }
+  ],
+  "presentationHeight": 9000
+}

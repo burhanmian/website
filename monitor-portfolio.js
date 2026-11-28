@@ -1,4 +1,4 @@
-import {projectsReady,openProject,isProjectOpen} from './project-view.js?v=68';
+import {projectsReady,openProject,isProjectOpen} from './project-view.js?v=74';
 import * as T from './assets/three.module.js';
 
 // Monitor boots into a quiet desktop OS, then eases into the portfolio gallery.

@@ -1,0 +1,31 @@
+{
+  "id": "volkron",
+  "cover": "assets/presentations/volkron/cover.jpg",
+  "gallery": [
+    {
+      "src": "assets/presentations/volkron/01.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 1"
+    },
+    {
+      "src": "assets/presentations/volkron/02.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 2"
+    },
+    {
+      "src": "assets/presentations/volkron/03.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 3"
+    },
+    {
+      "src": "assets/presentations/volkron/04.jpg",
+      "width": 1600,
+      "height": 900,
+      "name": "Presentation section 4"
+    }
+  ],
+  "presentationHeight": 6300
+}

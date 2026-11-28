@@ -1,0 +1,37 @@
+{
+  "id": "cara",
+  "cover": "assets/presentations/cara/cover.jpg",
+  "gallery": [
+    {
+      "src": "assets/presentations/cara/01.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 1"
+    },
+    {
+      "src": "assets/presentations/cara/02.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 2"
+    },
+    {
+      "src": "assets/presentations/cara/03.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 3"
+    },
+    {
+      "src": "assets/presentations/cara/04.jpg",
+      "width": 1600,
+      "height": 1800,
+      "name": "Presentation section 4"
+    },
+    {
+      "src": "assets/presentations/cara/05.jpg",
+      "width": 1600,
+      "height": 909,
+      "name": "Presentation section 5"
+    }
+  ],
+  "presentationHeight": 8109
+}

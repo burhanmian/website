@@ -1,0 +1,40 @@
+{
+  "completed": [
+    "01-curiosity",
+    "02-community",
+    "03-unreal",
+    "04-relief",
+    "06-xr"
+  ],
+  "pending": {
+    "chapter": "05-worlds",
+    "reason": "Higgsfield daily generation limit; no job submitted",
+    "request": {
+      "index": 4,
+      "params": {
+        "model": "gpt_image_2_6",
+        "output_format": "gif",
+        "size": "768x512",
+        "frame_count": 24,
+        "frame_duration_ms": 120,
+        "quality": "high",
+        "count": 1,
+        "medias": [
+          {
+            "role": "image",
+            "value": "57e81062-92ad-4cde-9b64-bfbdc0d674b4"
+          }
+        ],
+        "prompt": "Animate this exact black-and-white ink drawing as a seamless approximately 3-second GIF loop. Preserve all characters, linework, composition and pure white background. Real localized character movement inside the drawing, not a static picture. NO camera pan, zoom, image translation, fade, morphing, new characters or text. Restrained but clearly visible gestures, stable faces and coherent hands, each subject returns to initial pose for a clean loop. The designer types a few keystrokes with natural small finger and wrist movements and turns his head slightly between the two monitors. Blink once. Desk and monitors stay fixed, no changing text."
+      }
+    }
+  },
+  "qa": [
+    "Verified character motion in changing browser frames",
+    "Pause/play switches between GIF and still image",
+    "Only visible chapter animates",
+    "Closing story restores still images",
+    "390px mobile layout reviewed"
+  ],
+  "websitePlayback": "Disabled at user request; all six chapters use original static PNG illustrations."
+}

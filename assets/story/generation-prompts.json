@@ -1,0 +1,25 @@
+{
+  "method": "Built-in image generation",
+  "prompts": [
+    {
+      "id": "02-community",
+      "prompt": "Original black-and-white editorial ink illustration for a personal autobiographical portfolio, consistent with a warm hand-drawn storybook vignette. Confident imperfect black brush outlines, solid black hair, sparse crosshatching, simplified expressive faces, pure white background, generous whitespace. Entire figures and objects contained inside canvas with margins. Landscape 3:2 composition. No text, no logos, no border, no color, no photorealism. A Pakistani teenage boy conducting a DIY cloth bag-making workshop with three children with Down syndrome at a community center. Everyone participates as equals, smiling and concentrating, fabric and scissors on a low table. Respectful natural faces, no stereotyped exaggerated disability features."
+    },
+    {
+      "id": "03-unreal",
+      "prompt": "Original black-and-white editorial ink illustration for a personal autobiographical portfolio, consistent with a warm hand-drawn storybook vignette. Confident imperfect black brush outlines, solid black hair, sparse crosshatching, simplified expressive faces, pure white background, generous whitespace. Entire figures and objects contained inside canvas with margins. Landscape 3:2 composition. No text, no logos, no border, no color, no photorealism. A young Pakistani man with wavy black hair and a short beard leading a small game-development community meetup. Three peers sit with laptops while he explains a simple 3D scene on a screen. Friendly collaborative gestures, not corporate presentation."
+    },
+    {
+      "id": "04-relief",
+      "prompt": "Original black-and-white editorial ink illustration for a personal autobiographical portfolio, consistent with a warm hand-drawn storybook vignette. Confident imperfect black brush outlines, solid black hair, sparse crosshatching, simplified expressive faces, pure white background, generous whitespace. Entire figures and objects contained inside canvas with margins. Landscape 3:2 composition. No text, no logos, no border, no color, no photorealism. A young Pakistani man with wavy black hair and short beard wearing a face mask handing a bag of groceries and boxed supplies to a family during the COVID lockdown. Another volunteer organizes modest supply boxes beside him. Dignified equal interaction, no misery imagery."
+    },
+    {
+      "id": "05-worlds",
+      "prompt": "Original black-and-white editorial ink illustration for a personal autobiographical portfolio, consistent with a warm hand-drawn storybook vignette. Confident imperfect black brush outlines, solid black hair, sparse crosshatching, simplified expressive faces, pure white background, generous whitespace. Entire figures and objects contained inside canvas with margins. Landscape 3:2 composition. No text, no logos, no border, no color, no photorealism. A young Pakistani game designer with wavy black hair and short beard seated at a workstation, building an Unreal-style 3D game environment and a factory digital twin shown as simple wireframe scenes on two monitors. Sketchbook and game controller beside keyboard, thoughtful absorbed pose."
+    },
+    {
+      "id": "06-xr",
+      "prompt": "Original black-and-white editorial ink illustration for a personal autobiographical portfolio, consistent with a warm hand-drawn storybook vignette. Confident imperfect black brush outlines, solid black hair, sparse crosshatching, simplified expressive faces, pure white background, generous whitespace. Entire figures and objects contained inside canvas with margins. Landscape 3:2 composition. No text, no logos, no border, no color, no photorealism. A young Pakistani XR designer with wavy black hair and short beard sitting beside an adult trying a virtual reality headset in a calm comfortable chair, discussing and observing the prototype. Small laptop shows a simple peaceful landscape. Supportive collaborative research setting, no claims of medical cure."
+    }
+  ]
+}

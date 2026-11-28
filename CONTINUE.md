@@ -38,3 +38,6 @@ Motion regression checks: `node --test work/journey-motion.test.mjs`. These cove
 
 ## Taste-skill restyle (v8)
 style.css rewritten as one flat layer: one typeface, no gradients/shadows/hairlines, tour progress in the top centre, flat page-corner, entrance rises in page-effects.js. Direction dark-room, seed 787031352; lint clean. Open: no real photos/footage yet.
+
+## Current portfolio / OmegaX (25 November 2026)
+The default index is now the editorial project catalogue; the 3D studio remains in experience.html. Nine entries include OmegaX, whose full responsive case study lives at omegax.html. Its original source captures are in assets/omegax. See work/omegax-design-qa.md for content provenance and Playwright audit results. Older notes above about absent Undaunted imagery predate the supplied PDF imports.
